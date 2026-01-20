@@ -10,7 +10,7 @@ import (
 // User is a Zammad user. See https://docs.zammad.org/en/latest/api/user.html.
 type User struct {
 	ID             int       `json:"id"`
-	OrganizationID int       `json:"organization_id"`
+	OrganizationID int       `json:"organization_id,omitempty"`
 	Login          string    `json:"login"`
 	Firstname      string    `json:"firstname"`
 	Lastname       string    `json:"lastname"`
